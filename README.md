@@ -2,6 +2,8 @@
 
 > *"Tradition on a plate. Flavour in every bite."*
 
+**Live Website:** [https://pavishini.github.io/SAVORA/](https://pavishini.github.io/SAVORA/)
+
 A complete, responsive, animated multi-page restaurant portfolio website for **SAVORA – South Indian Kitchen**, built with pure **HTML5**, **CSS3**, and **Vanilla JavaScript** (no frameworks).
 
 ## Technologies Used
@@ -61,7 +63,7 @@ Then visit `http://localhost:8000` in your browser.
 1. Push the `SAVORA` folder contents to a GitHub repository.
 2. Open **Settings → Pages** in your repository.
 3. Under **Build and deployment**, select **Deploy from a branch**, choose your main branch and `/ (root)` folder, and click **Save**.
-4. Your live static site will be published at `https://<your-username>.github.io/<repo-name>/`.
+4. Your live static site is published at [https://pavishini.github.io/SAVORA/](https://pavishini.github.io/SAVORA/).
 
 ## Frontend-Only Limitations
 
@@ -78,5 +80,6 @@ Then visit `http://localhost:8000` in your browser.
 ## Author & Portfolio
 
 - **Designed & Developed By:** Pavishini Karthikeyan
+- **Live Site:** [pavishini.github.io/SAVORA](https://pavishini.github.io/SAVORA/)
 - **GitHub Portfolio:** [github.com/Pavishini](https://github.com/Pavishini?tab=repositories)
 - **LinkedIn:** [linkedin.com/in/pavishini-k](https://www.linkedin.com/in/pavishini-k)
